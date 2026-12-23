@@ -1,25 +1,3 @@
---[[
-    SHOPTTT Lag Fixer v2.0  —  Blox Fruits (executor)
-    ------------------------------------------------------------------
-    Giao diện kiểu cửa sổ PC: nền đen + viền neon công nghệ
-      - Nút  —  : thu nhỏ (chỉ còn thanh tiêu đề)
-      - Nút  □  : phóng to / thu lại kích thước
-      - Nút  ✕  : đóng menu (mở lại bằng RightShift hoặc nút Z nổi)
-      - Kéo thanh tiêu đề để di chuyển menu
-
-    Ba mục chính (đã làm đầy đủ):
-      1) Xoá Texture  : Texture + Decal + SurfaceAppearance (có thể hoàn tác)
-      2) Tắt hiệu ứng : ParticleEmitter, Beam, Trail, Smoke, Fire, Sparkles,
-                        Highlight, Lightning, SelectionBox,
-                        Blur/Bloom/SunRays/ColorCorrection/DepthOfField,
-                        Atmosphere, Clouds, Terrain (cỏ), Sky (bầu trời)
-      3) Ẩn người chơi khác : ẩn toàn bộ bộ phận nhân vật + Highlight +
-                        bảng tên (BillboardGui), tự ẩn cả phần xuất hiện sau
-
-    Các mục khác: Tắt đèn, Tắt bóng đổ, Hạ đồ hoạ tối đa, Tăng FPS,
-                  Tắt âm thanh, Màn hình đen, Tự động tối ưu (Auto).
-    Cấu hình tự lưu ra Shopttt_LagFixer_config.json và tự nạp lại lần sau.
-    Phím RightShift: ẩn / hiện menu.
 ]]
 
 local Players = game:GetService("Players")
